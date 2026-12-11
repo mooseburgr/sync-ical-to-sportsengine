@@ -2,7 +2,7 @@ module github.com/mooseburgr/sync-ical-to-sportsengine
 
 go 1.23.0
 
-toolchain go1.24.2
+toolchain go1.27.5
 
 require (
 	github.com/arran4/golang-ical v0.2.1
